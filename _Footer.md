@@ -1,1 +1,1 @@
-    vineethcchowdhary@gmail.com
+    vineethchowdhary@gmail.com
