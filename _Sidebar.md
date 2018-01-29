@@ -1,3 +1,4 @@
-# Header 1
-## Header 2 
-## Header 3
+#useful links
+
+man pages:
+https://ss64.com/bash/
