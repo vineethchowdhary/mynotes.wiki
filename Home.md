@@ -1,7 +1,50 @@
-Welcome to the Documentation wiki!
 
-Documenting the various repos and projects
+C
+        compilation process
+        stack execution
+        Assembly to C
+        C to Assembly
+        
+Linux Kernel
+        Kernel bringup steps
+        Main threads of operating system
+        IOCTL calls
+        system calls
 
-Useful links:
 
-man pages : https://ss64.com/bash/
+OS concepts
+        process management
+        Interrupt context
+        Scheduler mechanism
+        GIC controller
+        power management
+        Synchronization
+            threads
+            work ques
+            bottom halfs, 
+
+
+Embedded 
+        boot process
+        secure booting
+        platform initialization
+
+
+Protocols/pheripherals
+        GPIO
+        SPI
+        I2C
+        USB
+        ETHERNET
+        SATA
+        SDHCI / SD
+        GIC
+        TIMERS
+
+Yocto
+
+Python
+
+English 
+communication
+presentation
