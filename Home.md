@@ -46,5 +46,9 @@
         TIMERS
 
 # English 
-communication
-presentation
+        communication
+        presentation
+
+# Spirituality
+        Guruvastakam
+        
