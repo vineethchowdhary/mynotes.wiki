@@ -1,18 +1,22 @@
 
-C
-        compilation process
-        stack execution
-        Assembly to C
-        C to Assembly
-        
-Linux Kernel
+# C
+* compilation process
+* stack execution
+* Assembly to C
+* C to Assembly
+ 
+# Python
+  
+# Yocto
+     
+# Linux Kernel
         Kernel bringup steps
         Main threads of operating system
         IOCTL calls
         system calls
 
 
-OS concepts
+# OS concepts
         process management
         Interrupt context
         Scheduler mechanism
@@ -24,13 +28,13 @@ OS concepts
             bottom halfs, 
 
 
-Embedded 
+# Embedded 
         boot process
         secure booting
         platform initialization
 
 
-Protocols/pheripherals
+# Protocols/pheripherals
         GPIO
         SPI
         I2C
@@ -41,10 +45,6 @@ Protocols/pheripherals
         GIC
         TIMERS
 
-Yocto
-
-Python
-
-English 
+# English 
 communication
 presentation
