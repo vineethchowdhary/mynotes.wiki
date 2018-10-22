@@ -6,6 +6,8 @@
 * C to Assembly
  
 # Python
+
+https://github.com/vineethchowdhary/programming/tree/master/python
   
 # Yocto
      
