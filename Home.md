@@ -7,8 +7,8 @@
  
 # Python
 
-[Python examples](https://github.com/vineethchowdhary/programming/tree/master/python)
-[--_,-__-and-__xx__](https://github.com/vineethchowdhary/Documentation/wiki/Python:--_,-__-and-__xx__)
+* [Python examples](https://github.com/vineethchowdhary/programming/tree/master/python)
+* [--_,-__-and-__xx__](https://github.com/vineethchowdhary/Documentation/wiki/Python:--_,-__-and-__xx__)
   
 # Yocto
      
