@@ -4,7 +4,8 @@
 * stack execution
 * Assembly to C
 * C to Assembly
-pragma in c
+* pragma in c 
+* constructor and deconstructure in c
  
 # Python
 
